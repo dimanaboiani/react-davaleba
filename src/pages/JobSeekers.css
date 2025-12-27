@@ -1,0 +1,205 @@
+.job-seekers-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(to bottom, #f5f7fa 0%, #e8eaed 100%);
+}
+
+.page-content {
+  flex: 1;
+  padding: 3rem 1rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.header-section {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.page-title {
+  font-size: 2.75rem;
+  font-weight: 700;
+  color: #1a1f3a;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.5px;
+}
+
+.page-subtitle {
+  font-size: 1.2rem;
+  color: #5a6578;
+  margin: 0;
+  font-weight: 400;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 4rem 2rem;
+  font-size: 1.25rem;
+  color: #5a6578;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.error {
+  color: #c53030;
+  margin-bottom: 2rem;
+}
+
+.job-seekers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.job-seeker-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(26, 31, 58, 0.08), 0 2px 4px rgba(26, 31, 58, 0.04);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  animation: fadeIn 0.5s ease-out;
+  border: 1px solid rgba(212, 175, 106, 0.1);
+}
+
+.job-seeker-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(26, 31, 58, 0.12), 0 4px 16px rgba(26, 31, 58, 0.08);
+  border-color: rgba(212, 175, 106, 0.3);
+}
+
+.card-header {
+  background: linear-gradient(135deg, #2d3561 0%, #1a1f3a 100%);
+  color: white;
+  padding: 1.75rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(201, 169, 97, 0.15) 0%, transparent 100%);
+  pointer-events: none;
+}
+
+.seeker-name {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+  position: relative;
+  z-index: 1;
+}
+
+.seeker-username {
+  font-size: 0.95rem;
+  opacity: 0.85;
+  margin: 0;
+  font-weight: 400;
+  position: relative;
+  z-index: 1;
+}
+
+.card-body {
+  padding: 2rem;
+}
+
+.info-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+}
+
+.info-row:last-of-type {
+  margin-bottom: 0;
+}
+
+.info-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #8b95a7;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 0.5rem;
+}
+
+.info-value {
+  font-size: 1.05rem;
+  color: #2d3561;
+  word-break: break-word;
+  font-weight: 500;
+}
+
+.skills-section {
+  margin-top: 1.75rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  margin-top: 0.875rem;
+}
+
+.skill-tag {
+  background: linear-gradient(135deg, #2d3561 0%, #1a1f3a 100%);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  display: inline-block;
+  box-shadow: 0 2px 4px rgba(26, 31, 58, 0.2);
+  transition: all 0.2s ease;
+}
+
+.skill-tag:hover {
+  background: linear-gradient(135deg, #c9a961 0%, #d4af6a 100%);
+  color: #1a1f3a;
+  transform: translateY(-1px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .page-content {
+    padding: 2rem 1rem;
+  }
+
+  .page-title {
+    font-size: 2.25rem;
+  }
+
+  .page-subtitle {
+    font-size: 1.05rem;
+  }
+
+  .job-seekers-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .card-body {
+    padding: 1.5rem;
+  }
+}
+
